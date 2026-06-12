@@ -1,0 +1,13 @@
+app = "oura-telegram-bot"
+primary_region = "mad"
+
+[build]
+
+# Bot de Telegram - no necesita puerto HTTP
+[env]
+  PYTHONUNBUFFERED = "1"
+
+[[vm]]
+  memory = "256mb"
+  cpu_kind = "shared"
+  cpus = 1
